@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT Plugin"
+  short_description: "Build and debug private ChatGPT plugins with MCP"
+  default_prompt: "Use $chatgpt-plugin to connect this app to ChatGPT with one read-only MCP tool and verify the result."
